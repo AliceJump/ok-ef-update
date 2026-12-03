@@ -7,7 +7,7 @@ from src.core.email_config import email_config_option
 from src.interaction.EfInteraction import EfInteraction
 from src.tasks.daily.finally_file import decode
 
-version = "v2.0.32"
+version = "v2.0.33"
 
 
 def blur_area(width, height):
@@ -154,7 +154,6 @@ config = {
         ["src.tasks.onetime.CreditShopTask", "CreditShopTask"],
         ["src.tasks.onetime.DailyBattleTask", "DailyBattleTask"],
         ["src.tasks.onetime.DemoBattleTask", "DemoBattleTask"],
-        ["src.tasks.onetime.DailyYingTuoTask", "DailyYingTuoTask"],
         ["src.tasks.onetime.ActivityRewardTask", "ActivityRewardTask"],
         ["src.tasks.onetime.DailyRewardTask", "DailyRewardTask"],
         ["src.tasks.onetime.DailyDeliveryTask", "DailyDeliveryTask"],
@@ -166,7 +165,6 @@ config = {
         ["src.tasks.onetime.DeliveryTask", "DeliveryTask"],
         ["src.tasks.onetime.BattleTask", "BattleTask"],
         ["src.tasks.onetime.DemoDrawTask", "DemoDrawTask"],
-        ["src.tasks.onetime.YingTuoTask", "YingTuoTask"],
         ["src.tasks.onetime.TestStartGame", "TestStartGame"],
         ["src.tasks.test.TestReloginTask", "TestReloginTask"],
         ["src.tasks.test.RealtimeDetectTask", "RealtimeYoloScanTask"],
