@@ -7,7 +7,7 @@ from src.core.email_config import email_config_option
 from src.interaction.EfInteraction import EfInteraction
 from src.tasks.daily.finally_file import decode
 
-version = "v2.0.34"
+version = "v2.0.35"
 
 
 def blur_area(width, height):
