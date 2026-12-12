@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="es_ES" sourcelanguage="en_US">
     <context>
         <name>@default</name>
@@ -497,6 +498,58 @@
             <source>Import failed: {error}</source>
             <translation>Error al importar: {error}</translation>
         </message>
+        <message>
+            <source>Develop</source>
+            <translation>Desarrollo</translation>
+        </message>
+        <message>
+            <source>Diagnosis</source>
+            <translation>Diagnóstico</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>Desconectar</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>Juego</translation>
+        </message>
+        <message>
+            <source>Log</source>
+            <translation>Registro</translation>
+        </message>
+        <message>
+            <source>Remote Control</source>
+            <translation>Control remoto</translation>
+        </message>
+        <message>
+            <source>Run</source>
+            <translation>Ejecutar</translation>
+        </message>
+        <message>
+            <source>Success</source>
+            <translation>Éxito</translation>
+        </message>
+        <message>
+            <source>{owner} is controlling the app. Other tasks are stopped.</source>
+            <translation>{owner} está controlando la aplicación. Las demás tareas están detenidas.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>New version available</source>
+            <translation>Nueva versión disponible</translation>
+        </message>
+        <message>
+            <source>Version {version} is available.</source>
+            <translation>La versión {version} está disponible.</translation>
+        </message>
+        <message>
+            <source>Child Session</source>
+            <translation>Sesión secundaria</translation>
+        </message>
     </context>
     <context>
         <name>MessageWindow</name>
@@ -550,6 +603,10 @@
         <message>
             <source>Search options...</source>
             <translation>Buscar opciones...</translation>
+        </message>
+        <message>
+            <source>Edit List</source>
+            <translation>Editar lista</translation>
         </message>
     </context>
     <context>
@@ -644,6 +701,10 @@
             <source>Only use when using AutoHDR (Not Recommended)</source>
             <translation>Usar solo con AutoHDR (no recomendado)</translation>
         </message>
+        <message>
+            <source>ChildSession - Game in the child session, your mouse and keyboard stay free</source>
+            <translation>ChildSession - El juego en la sesión secundaria; tu ratón y teclado quedan libres</translation>
+        </message>
     </context>
     <context>
         <name>SettingTab</name>
@@ -722,6 +783,26 @@
         <message>
             <source>Configuration takes effect after restart</source>
             <translation>La configuración se aplicará después de reiniciar</translation>
+        </message>
+        <message>
+            <source>Window Material</source>
+            <translation>Material de la ventana</translation>
+        </message>
+        <message>
+            <source>Mica tints the window with your wallpaper, Acrylic blurs what is behind it</source>
+            <translation>Mica tiñe la ventana con tu fondo de pantalla; Acrílico desenfoca lo que hay detrás</translation>
+        </message>
+        <message>
+            <source>Mica</source>
+            <translation>Mica</translation>
+        </message>
+        <message>
+            <source>Acrylic</source>
+            <translation>Acrílico</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Ninguno</translation>
         </message>
     </context>
     <context>
@@ -997,6 +1078,10 @@
         <message>
             <source>Please Start First</source>
             <translation>Inicie primero</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>Navegador</translation>
         </message>
     </context>
     <context>
@@ -1677,6 +1762,30 @@
             <translation>ID del canal de QQ que recibirá las notificaciones</translation>
         </message>
         <message>
+            <source>PushPlus Notification</source>
+            <translation>Notificación de PushPlus</translation>
+        </message>
+        <message>
+            <source>PushPlus Token</source>
+            <translation>Token de PushPlus</translation>
+        </message>
+        <message>
+            <source>PushPlus Topic</source>
+            <translation>Código de grupo de PushPlus</translation>
+        </message>
+        <message>
+            <source>Send notifications through PushPlus (pushplus.plus)</source>
+            <translation>Enviar notificaciones mediante PushPlus (pushplus.plus)</translation>
+        </message>
+        <message>
+            <source>User or message token from pushplus.plus</source>
+            <translation>Token de usuario o de mensaje de pushplus.plus</translation>
+        </message>
+        <message>
+            <source>Optional group code; leave empty to send only to yourself</source>
+            <translation>Código de grupo opcional; déjalo vacío para enviarte solo a ti</translation>
+        </message>
+        <message>
             <source>Choose where notifications are delivered. Notifications always appear in the app; enable any additional providers you want to receive them.</source>
             <translation>Elige dónde se entregan las notificaciones. Siempre aparecen en la aplicación; activa los proveedores adicionales en los que quieras recibirlas.</translation>
         </message>
@@ -1900,6 +2009,160 @@
             <source>Paused because browser exited</source>
             <translation>En pausa porque se cerró el navegador</translation>
         </message>
+        <message>
+            <source>Create Start Menu Shortcut</source>
+            <translation>Crear acceso directo en el menú Inicio</translation>
+        </message>
+        <message>
+            <source>Create Desktop Shortcut</source>
+            <translation>Crear acceso directo en el escritorio</translation>
+        </message>
+        <message>
+            <source>Create or update the Start Menu shortcut when the app starts</source>
+            <translation>Crear o actualizar el acceso directo del menú Inicio al iniciar la aplicación</translation>
+        </message>
+        <message>
+            <source>Create or update the Desktop shortcut when the app starts</source>
+            <translation>Crear o actualizar el acceso directo del escritorio al iniciar la aplicación</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>Juego</translation>
+        </message>
+        <message>
+            <source>Tasks</source>
+            <translation>Tareas</translation>
+        </message>
+        <message>
+            <source>Application</source>
+            <translation>Aplicación</translation>
+        </message>
+        <message>
+            <source>Shortcuts</source>
+            <translation>Accesos directos</translation>
+        </message>
+        <message>
+            <source>Developer</source>
+            <translation>Desarrollador</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Otros</translation>
+        </message>
+        <message>
+            <source>Created or updated shortcuts: {paths}</source>
+            <translation>Accesos directos creados o actualizados: {paths}</translation>
+        </message>
+        <message>
+            <source>Bark Notification</source>
+            <translation>Notificaciones de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Server URL</source>
+            <translation>URL del servidor de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Device Key</source>
+            <translation>Clave del dispositivo de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Group</source>
+            <translation>Grupo de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Sound</source>
+            <translation>Sonido de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Level</source>
+            <translation>Nivel de Bark</translation>
+        </message>
+        <message>
+            <source>Bark Archive</source>
+            <translation>Historial de Bark</translation>
+        </message>
+        <message>
+            <source>Send notifications through the Bark iOS app</source>
+            <translation>Enviar notificaciones mediante Bark iOS App</translation>
+        </message>
+        <message>
+            <source>Bark server URL; do not change unless needed</source>
+            <translation>URL del servidor Bark; cambiar solo si es necesario</translation>
+        </message>
+        <message>
+            <source>Device key registered in the Bark app</source>
+            <translation>Clave del dispositivo registrada en Bark App</translation>
+        </message>
+        <message>
+            <source>Notification group; leave empty to send without a group</source>
+            <translation>Grupo de notificaciones; dejar vacio para enviar sin grupo</translation>
+        </message>
+        <message>
+            <source>Ringtone name; leave empty to use the app default</source>
+            <translation>Nombre del tono; dejar vacío para usar el tono predeterminado de la app</translation>
+        </message>
+        <message>
+            <source>Normal: display immediately and wake the screen
+Passive: notification list only
+Time Sensitive: show during Focus
+Critical: sound even in silent mode</source>
+            <translation>Normal: mostrar de inmediato y encender la pantalla
+Silenciosa: solo añadir a la lista
+Urgente: mostrar durante Concentración
+Crítica: sonar incluso en modo silencio</translation>
+        </message>
+        <message>
+            <source>Whether to save notifications in Bark history</source>
+            <translation>Guardar o no las notificaciones en el historial de Bark</translation>
+        </message>
+        <message>
+            <source>App Default</source>
+            <translation>Predeterminado de la app</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Guardar</translation>
+        </message>
+        <message>
+            <source>Do Not Save</source>
+            <translation>No guardar</translation>
+        </message>
+        <message>
+            <source>active</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>passive</source>
+            <translation>Silencioso</translation>
+        </message>
+        <message>
+            <source>timeSensitive</source>
+            <translation>Urgente</translation>
+        </message>
+        <message>
+            <source>Bark Icon</source>
+            <translation>Icono de Bark</translation>
+        </message>
+        <message>
+            <source>Bark URL</source>
+            <translation>Enlace de Bark</translation>
+        </message>
+        <message>
+            <source>Notification icon URL; leave empty to use the app default icon</source>
+            <translation>URL del icono; dejar vacío para usar el icono predeterminado de la app</translation>
+        </message>
+        <message>
+            <source>Link to open when the notification is tapped</source>
+            <translation>Enlace que se abre al tocar la notificación</translation>
+        </message>
+        <message>
+            <source>critical</source>
+            <translation>Alerta crítica</translation>
+        </message>
+        <message>
+            <source>Child session is not ready. Open the Child Session tab and connect.</source>
+            <translation>La sesión secundaria no está lista. Abre la pestaña Sesión secundaria y conecta.</translation>
+        </message>
     </context>
     <context>
         <name>ScheduleTaskTable</name>
@@ -2065,6 +2328,26 @@
         <message>
             <source>Cancel</source>
             <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modificar</translation>
+        </message>
+        <message>
+            <source>Modify Schedule Task</source>
+            <translation>Modificar tarea programada</translation>
+        </message>
+        <message>
+            <source>Task Index (-t)</source>
+            <translation>Índice de tarea (-t)</translation>
+        </message>
+        <message>
+            <source>Task Name</source>
+            <translation>Nombre de la tarea</translation>
+        </message>
+        <message>
+            <source>Windows runs the app with this task at the chosen time, even when it is closed.</source>
+            <translation>Windows abre la aplicación y ejecuta esta tarea a la hora elegida, aunque esté cerrada.</translation>
         </message>
     </context>
     <context>
@@ -2260,6 +2543,26 @@
             <source>Failed to create task</source>
             <translation>Error al crear la tarea</translation>
         </message>
+        <message>
+            <source>Current App</source>
+            <translation>Aplicación actual</translation>
+        </message>
+        <message>
+            <source>No scheduled tasks</source>
+            <translation>No hay tareas programadas</translation>
+        </message>
+        <message>
+            <source>Run a task every day, week or month without opening the app.</source>
+            <translation>Ejecuta una tarea cada día, semana o mes sin abrir la aplicación.</translation>
+        </message>
+        <message>
+            <source>Task Schedule</source>
+            <translation>Programación de tareas</translation>
+        </message>
+        <message>
+            <source>Windows Task Scheduler starts the app and runs these tasks, even when the app is closed.</source>
+            <translation>El Programador de tareas de Windows abre la aplicación y ejecuta estas tareas, aunque esté cerrada.</translation>
+        </message>
     </context>
     <context>
         <name>MarkUpWindow</name>
@@ -2282,6 +2585,26 @@
         <message>
             <source>Right click to copy color</source>
             <translation>Clic derecho para copiar color</translation>
+        </message>
+        <message>
+            <source>Features</source>
+            <translation>Características</translation>
+        </message>
+        <message>
+            <source>Next image (→)</source>
+            <translation>Imagen siguiente (→)</translation>
+        </message>
+        <message>
+            <source>No features yet. Press R and click two corners to draw one.</source>
+            <translation>Aún no hay características. Pulsa R y haz clic en dos esquinas para dibujar una.</translation>
+        </message>
+        <message>
+            <source>Previous image (←)</source>
+            <translation>Imagen anterior (←)</translation>
+        </message>
+        <message>
+            <source>Scroll to zoom  ·  Drag empty space to pan  ·  Drag a box to move it, its edges to resize  ·  Right click to copy the color  ·  Changes save automatically</source>
+            <translation>Rueda para ampliar  ·  Arrastra un espacio vacío para desplazarte  ·  Arrastra un recuadro para moverlo y sus bordes para redimensionarlo  ·  Clic derecho para copiar el color  ·  Los cambios se guardan solos</translation>
         </message>
     </context>
     <context>
@@ -2321,6 +2644,10 @@
         <message>
             <source>Already exists in '{}'</source>
             <translation>Ya existe en '{}'</translation>
+        </message>
+        <message>
+            <source>Name the feature tasks will look for.</source>
+            <translation>Pon nombre a la característica que buscarán las tareas.</translation>
         </message>
     </context>
     <context>
@@ -2917,6 +3244,46 @@
             <source>Error copying task: {error}</source>
             <translation>Error al copiar la tarea: {error}</translation>
         </message>
+        <message>
+            <source>Class Name (English only)</source>
+            <translation>Nombre de clase (solo letras inglesas)</translation>
+        </message>
+        <message>
+            <source>Click a call to insert it at the cursor.</source>
+            <translation>Haz clic en una llamada para insertarla en el cursor.</translation>
+        </message>
+        <message>
+            <source>Confirm</source>
+            <translation>Confirmar</translation>
+        </message>
+        <message>
+            <source>Create a task from scratch or copy an existing one to start.</source>
+            <translation>Crea una tarea desde cero o copia una existente para empezar.</translation>
+        </message>
+        <message>
+            <source>Description (Optional)</source>
+            <translation>Descripción (opcional)</translation>
+        </message>
+        <message>
+            <source>Don't Save</source>
+            <translation>No guardar</translation>
+        </message>
+        <message>
+            <source>No scripts yet</source>
+            <translation>Aún no hay scripts</translation>
+        </message>
+        <message>
+            <source>Select task to copy...</source>
+            <translation>Selecciona la tarea a copiar...</translation>
+        </message>
+        <message>
+            <source>Task Name</source>
+            <translation>Nombre de la tarea</translation>
+        </message>
+        <message>
+            <source>Templates</source>
+            <translation>Plantillas</translation>
+        </message>
     </context>
     <context>
         <name>CreateTaskDialog</name>
@@ -3094,6 +3461,10 @@
             <source>Could not write screenshot to {path}</source>
             <translation>No se pudo guardar la captura de pantalla en {path}</translation>
         </message>
+        <message>
+            <source>Take a screenshot of the game, then mark up the features tasks should find.</source>
+            <translation>Haz una captura del juego y marca las características que deben encontrar las tareas.</translation>
+        </message>
     </context>
     <context>
         <name>TemplateInputDialog</name>
@@ -3136,6 +3507,18 @@
             <source>BrowserInteraction</source>
             <translation>BrowserInteraction - Segundo plano</translation>
         </message>
+        <message>
+            <source>Default Interaction</source>
+            <translation>Interacción predeterminada</translation>
+        </message>
+        <message>
+            <source>WindowsInteraction</source>
+            <translation>Interacción de Windows</translation>
+        </message>
+        <message>
+            <source>ChildSession</source>
+            <translation>ChildSession - Ratón y teclado dentro de la sesión secundaria</translation>
+        </message>
     </context>
     <context>
         <name>ImportWarningDialog</name>
@@ -3169,6 +3552,22 @@
         <message>
             <source>Confirm Delete</source>
             <translation>Confirmar eliminación</translation>
+        </message>
+        <message>
+            <source>Copy annotation</source>
+            <translation>Copiar anotación</translation>
+        </message>
+        <message>
+            <source>Copy color</source>
+            <translation>Copiar color</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>Eliminar</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modificar</translation>
         </message>
     </context>
     <context>
@@ -3289,6 +3688,10 @@
         <message>
             <source>Download</source>
             <translation>Descargar</translation>
+        </message>
+        <message>
+            <source>Switch</source>
+            <translation>Cambiar</translation>
         </message>
     </context>
     <context>
@@ -3416,6 +3819,14 @@
             <source>The release archive is not a newer plugin version</source>
             <translation>El archivo de la versión no contiene una versión más reciente del complemento</translation>
         </message>
+        <message>
+            <source>Add a plugin from a ZIP file or a GitHub release.</source>
+            <translation>Añade un complemento desde un archivo ZIP o una versión de GitHub.</translation>
+        </message>
+        <message>
+            <source>From GitHub: {}</source>
+            <translation>Desde GitHub: {}</translation>
+        </message>
     </context>
     <context>
         <name>LabelAndMcpServer</name>
@@ -3449,6 +3860,392 @@
         <message>
             <source>Failed after {seconds}s</source>
             <translation>Error tras {seconds} s</translation>
+        </message>
+    </context>
+    <context>
+        <name>ConnectionPopover</name>
+        <message>
+            <source>Game window</source>
+            <translation>Ventana del juego</translation>
+        </message>
+        <message>
+            <source>Open folder</source>
+            <translation>Abrir carpeta</translation>
+        </message>
+    </context>
+    <context>
+        <name>DiagnosisPage</name>
+        <message>
+            <source>Boxes</source>
+            <translation>Recuadros</translation>
+        </message>
+        <message>
+            <source>Captures, OCR results and task screenshots appear here.</source>
+            <translation>Aquí aparecen las capturas, los resultados de OCR y las capturas de las tareas.</translation>
+        </message>
+        <message>
+            <source>Developer</source>
+            <translation>Desarrollador</translation>
+        </message>
+        <message>
+            <source>Dump Threads</source>
+            <translation>Volcar hilos</translation>
+        </message>
+        <message>
+            <source>No screenshot yet. Capture one to see it here.</source>
+            <translation>Aún no hay capturas. Haz una para verla aquí.</translation>
+        </message>
+        <message>
+            <source>No text found</source>
+            <translation>No se encontró texto</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Open image</source>
+            <translation>Abrir imagen</translation>
+        </message>
+        <message>
+            <source>Open screenshot folder</source>
+            <translation>Abrir carpeta de capturas</translation>
+        </message>
+        <message>
+            <source>Original</source>
+            <translation>Original</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recientes</translation>
+        </message>
+        <message>
+            <source>Run OCR on the current frame and save a screenshot with the text boxes</source>
+            <translation>Ejecuta OCR en el fotograma actual y guarda una captura con los recuadros de texto</translation>
+        </message>
+        <message>
+            <source>Saved to {path}</source>
+            <translation>Guardado en {path}</translation>
+        </message>
+        <message>
+            <source>Screenshots</source>
+            <translation>Capturas</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Mostrar en la carpeta</translation>
+        </message>
+        <message>
+            <source>Write every thread's stack to logs/thread_dumps.txt</source>
+            <translation>Escribe la pila de cada hilo en logs/thread_dumps.txt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Dialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Aceptar</translation>
+        </message>
+    </context>
+    <context>
+        <name>LogPage</name>
+        <message>
+            <source>Jump to latest</source>
+            <translation>Ir al final</translation>
+        </message>
+        <message>
+            <source>lines</source>
+            <translation>líneas</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavigationView</name>
+        <message>
+            <source>Collapse</source>
+            <translation>Contraer</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Expandir</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunBar</name>
+        <message>
+            <source>+{count} queued</source>
+            <translation>+{count} en cola</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Cancel this task</source>
+            <translation>Cancelar esta tarea</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>Juego</translation>
+        </message>
+        <message>
+            <source>Launches the game if needed, then runs triggers and queued tasks</source>
+            <translation>Abre el juego si hace falta y luego ejecuta los disparadores y las tareas en cola</translation>
+        </message>
+        <message>
+            <source>Launching {name}</source>
+            <translation>Iniciando {name}</translation>
+        </message>
+        <message>
+            <source>No game selected</source>
+            <translation>Ningún juego seleccionado</translation>
+        </message>
+        <message>
+            <source>Pause {name}</source>
+            <translation>Pausar {name}</translation>
+        </message>
+        <message>
+            <source>Start {name}</source>
+            <translation>Iniciar {name}</translation>
+        </message>
+    </context>
+    <context>
+        <name>TaskDetail</name>
+        <message>
+            <source>This task has no settings.</source>
+            <translation>Esta tarea no tiene ajustes.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TasksPage</name>
+        <message>
+            <source>All</source>
+            <translation>Todas</translation>
+        </message>
+        <message>
+            <source>More actions</source>
+            <translation>Más acciones</translation>
+        </message>
+        <message>
+            <source>On-demand</source>
+            <translation>Manuales</translation>
+        </message>
+        <message>
+            <source>Paused</source>
+            <translation>En pausa</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>En cola</translation>
+        </message>
+        <message>
+            <source>Run task</source>
+            <translation>Ejecutar tarea</translation>
+        </message>
+        <message>
+            <source>Select a task to see its settings.</source>
+            <translation>Selecciona una tarea para ver sus ajustes.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ajustes</translation>
+        </message>
+        <message>
+            <source>Triggers</source>
+            <translation>Disparadores</translation>
+        </message>
+    </context>
+    <context>
+        <name>Toast</name>
+        <message>
+            <source>Close</source>
+            <translation>Cerrar</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChildSessionTab</name>
+        <message>
+            <source>Enable</source>
+            <translation>Activar</translation>
+        </message>
+        <message>
+            <source>Forget</source>
+            <translation>Olvidar</translation>
+        </message>
+        <message>
+            <source>Child session sign-in</source>
+            <translation>Inicio de sesión secundaria</translation>
+        </message>
+        <message>
+            <source>Enter your Windows account password (not the PIN). For a Microsoft account, this is the Microsoft account password. It is saved in Windows Credential Manager.</source>
+            <translation>Introduce la contraseña de tu cuenta de Windows (no el PIN). Para una cuenta Microsoft, es la contraseña de la cuenta Microsoft. Se guarda en el Administrador de credenciales de Windows.</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contraseña</translation>
+        </message>
+        <message>
+            <source>Child Session</source>
+            <translation>Sesión secundaria</translation>
+        </message>
+        <message>
+            <source>Child sessions in Windows</source>
+            <translation>Sesiones secundarias en Windows</translation>
+        </message>
+        <message>
+            <source>Saved password</source>
+            <translation>Contraseña guardada</translation>
+        </message>
+        <message>
+            <source>Run the agent as admin</source>
+            <translation>Ejecutar el agente como administrador</translation>
+        </message>
+        <message>
+            <source>Needed when the game runs as admin; Windows asks once per session sign-in.</source>
+            <translation>Necesario si el juego se ejecuta como administrador; Windows lo pregunta una vez por inicio de sesión.</translation>
+        </message>
+        <message>
+            <source>Close in the child session</source>
+            <translation>Cerrar en la sesión secundaria</translation>
+        </message>
+        <message>
+            <source>Startup apps to close in the child session only, comma separated.</source>
+            <translation>Apps de inicio que se cierran solo en la sesión secundaria, separadas por comas.</translation>
+        </message>
+        <message>
+            <source>View only</source>
+            <translation>Solo ver</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Activado</translation>
+        </message>
+        <message>
+            <source>Off. Needs admin once.</source>
+            <translation>Desactivado. Requiere administrador una vez.</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Sin guardar</translation>
+        </message>
+        <message>
+            <source>Enabling child sessions needs admin. Restart this app as admin and try again.</source>
+            <translation>Activar las sesiones secundarias requiere administrador. Reinicia esta app como administrador e inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>Child sessions enabled.</source>
+            <translation>Sesiones secundarias activadas.</translation>
+        </message>
+        <message>
+            <source>Windows refused to enable child sessions.</source>
+            <translation>Windows rechazó activar las sesiones secundarias.</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Iniciar sesión</translation>
+        </message>
+        <message>
+            <source>Windows refused to sign out the child session.</source>
+            <translation>Windows rechazó cerrar la sesión secundaria.</translation>
+        </message>
+        <message>
+            <source>Saved for {user}</source>
+            <translation>Guardada para {user}</translation>
+        </message>
+        <message>
+            <source>Sign-in failed (code {code}). If your password changed, forget the saved password and connect again.</source>
+            <translation>Error al iniciar sesión (código {code}). Si cambiaste la contraseña, olvida la guardada y vuelve a conectar.</translation>
+        </message>
+        <message>
+            <source>Forget password</source>
+            <translation>Olvidar contraseña</translation>
+        </message>
+        <message>
+            <source>admin</source>
+            <translation>administrador</translation>
+        </message>
+        <message>
+            <source>not admin</source>
+            <translation>sin administrador</translation>
+        </message>
+        <message>
+            <source>Could not start the session view: {error}</source>
+            <translation>No se pudo iniciar la vista de la sesión: {error}</translation>
+        </message>
+        <message>
+            <source>Not started</source>
+            <translation>Sin iniciar</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation>Iniciar</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ajustes</translation>
+        </message>
+        <message>
+            <source>Runs the game in a separate Windows session, so tasks never use your mouse and keyboard. Select the ChildSession capture to use it. The session stops when ok-script exits.</source>
+            <translation>Ejecuta el juego en una sesión de Windows aparte, así las tareas nunca usan tu ratón ni tu teclado. Elige la captura ChildSession para usarla. La sesión se detiene al salir de ok-script.</translation>
+        </message>
+        <message>
+            <source>Start with ok-script</source>
+            <translation>Iniciar con ok-script</translation>
+        </message>
+        <message>
+            <source>When the ChildSession capture is selected, start the child session with ok-script.</source>
+            <translation>Con la captura ChildSession seleccionada, inicia la sesión secundaria al abrir ok-script.</translation>
+        </message>
+        <message>
+            <source>Stop</source>
+            <translation>Detener</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Iniciando</translation>
+        </message>
+        <message>
+            <source>Child sessions are off in Windows. Enable them in Settings.</source>
+            <translation>Las sesiones secundarias están desactivadas en Windows. Actívalas en Ajustes.</translation>
+        </message>
+        <message>
+            <source>Press Start to sign in the child session.</source>
+            <translation>Pulsa Iniciar para iniciar la sesión secundaria.</translation>
+        </message>
+        <message>
+            <source>Running</source>
+            <translation>En marcha</translation>
+        </message>
+        <message>
+            <source>game: not started</source>
+            <translation>juego: sin iniciar</translation>
+        </message>
+        <message>
+            <source>agent: starting, about a minute after sign-in</source>
+            <translation>agente: iniciándose, un minuto tras el inicio de sesión</translation>
+        </message>
+        <message>
+            <source>Stop the child session?</source>
+            <translation>¿Detener la sesión secundaria?</translation>
+        </message>
+        <message>
+            <source>Closes the game in the child session. It also stops when ok-script exits.</source>
+            <translation>Cierra el juego de la sesión secundaria. También se detiene al salir de ok-script.</translation>
+        </message>
+        <message>
+            <source>Session {id}</source>
+            <translation>Sesión {id}</translation>
+        </message>
+        <message>
+            <source>agent: {admin}</source>
+            <translation>agente: {admin}</translation>
+        </message>
+        <message>
+            <source>game: {title} {width}x{height}</source>
+            <translation>juego: {title} {width}x{height}</translation>
         </message>
     </context>
 </TS>

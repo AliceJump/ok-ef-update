@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="ko_KR" sourcelanguage="en_US">
     <context>
         <name>@default</name>
@@ -498,6 +499,58 @@
             <source>Import failed: {error}</source>
             <translation>가져오기 실패: {error}</translation>
         </message>
+        <message>
+            <source>Develop</source>
+            <translation>개발</translation>
+        </message>
+        <message>
+            <source>Diagnosis</source>
+            <translation>진단</translation>
+        </message>
+        <message>
+            <source>Disconnect</source>
+            <translation>연결 해제</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>Log</source>
+            <translation>로그</translation>
+        </message>
+        <message>
+            <source>Remote Control</source>
+            <translation>원격 제어</translation>
+        </message>
+        <message>
+            <source>Run</source>
+            <translation>실행</translation>
+        </message>
+        <message>
+            <source>Success</source>
+            <translation>성공</translation>
+        </message>
+        <message>
+            <source>{owner} is controlling the app. Other tasks are stopped.</source>
+            <translation>{owner}이(가) 앱을 제어하고 있습니다. 다른 작업은 중지되었습니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>New version available</source>
+            <translation>새 버전을 사용할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Version {version} is available.</source>
+            <translation>버전 {version}을(를) 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Child Session</source>
+            <translation>자식 세션</translation>
+        </message>
     </context>
     <context>
         <name>MessageWindow</name>
@@ -551,6 +604,10 @@
         <message>
             <source>Search options...</source>
             <translation>옵션 검색...</translation>
+        </message>
+        <message>
+            <source>Edit List</source>
+            <translation>목록 편집</translation>
         </message>
     </context>
     <context>
@@ -645,6 +702,10 @@
             <source>Only use when using AutoHDR (Not Recommended)</source>
             <translation>AutoHDR 사용 시에만 사용 (권장하지 않음)</translation>
         </message>
+        <message>
+            <source>ChildSession - Game in the child session, your mouse and keyboard stay free</source>
+            <translation>ChildSession - 게임이 자식 세션에서 실행되어 마우스와 키보드를 사용하지 않음</translation>
+        </message>
     </context>
     <context>
         <name>SettingTab</name>
@@ -723,6 +784,26 @@
         <message>
             <source>Configuration takes effect after restart</source>
             <translation>다시 시작하면 구성이 적용됩니다</translation>
+        </message>
+        <message>
+            <source>Window Material</source>
+            <translation>창 재질</translation>
+        </message>
+        <message>
+            <source>Mica tints the window with your wallpaper, Acrylic blurs what is behind it</source>
+            <translation>Mica는 바탕 화면 배경으로 창에 색을 입히고, 아크릴은 창 뒤를 흐리게 보여 줍니다</translation>
+        </message>
+        <message>
+            <source>Mica</source>
+            <translation>Mica</translation>
+        </message>
+        <message>
+            <source>Acrylic</source>
+            <translation>아크릴</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>없음</translation>
         </message>
     </context>
     <context>
@@ -998,6 +1079,10 @@
         <message>
             <source>Please Start First</source>
             <translation>먼저 시작해 주세요</translation>
+        </message>
+        <message>
+            <source>Browser</source>
+            <translation>브라우저</translation>
         </message>
     </context>
     <context>
@@ -1678,6 +1763,30 @@
             <translation>알림을 받을 QQ 채널 ID</translation>
         </message>
         <message>
+            <source>PushPlus Notification</source>
+            <translation>PushPlus 알림</translation>
+        </message>
+        <message>
+            <source>PushPlus Token</source>
+            <translation>PushPlus 토큰</translation>
+        </message>
+        <message>
+            <source>PushPlus Topic</source>
+            <translation>PushPlus 그룹 코드</translation>
+        </message>
+        <message>
+            <source>Send notifications through PushPlus (pushplus.plus)</source>
+            <translation>PushPlus(pushplus.plus)로 알림 보내기</translation>
+        </message>
+        <message>
+            <source>User or message token from pushplus.plus</source>
+            <translation>pushplus.plus의 사용자 토큰 또는 메시지 토큰</translation>
+        </message>
+        <message>
+            <source>Optional group code; leave empty to send only to yourself</source>
+            <translation>선택적 그룹 코드이며 비워 두면 본인에게만 전송합니다</translation>
+        </message>
+        <message>
             <source>Choose where notifications are delivered. Notifications always appear in the app; enable any additional providers you want to receive them.</source>
             <translation>알림을 받을 위치를 선택하세요. 알림은 항상 앱에 표시되며, 추가로 받을 공급자를 활성화할 수 있습니다.</translation>
         </message>
@@ -1901,6 +2010,160 @@
             <source>Paused because browser exited</source>
             <translation>브라우저가 종료되어 일시 중지되었습니다</translation>
         </message>
+        <message>
+            <source>Create Start Menu Shortcut</source>
+            <translation>시작 메뉴 바로 가기 만들기</translation>
+        </message>
+        <message>
+            <source>Create Desktop Shortcut</source>
+            <translation>바탕 화면 바로 가기 만들기</translation>
+        </message>
+        <message>
+            <source>Create or update the Start Menu shortcut when the app starts</source>
+            <translation>앱 시작 시 시작 메뉴 바로 가기를 만들거나 업데이트합니다</translation>
+        </message>
+        <message>
+            <source>Create or update the Desktop shortcut when the app starts</source>
+            <translation>앱 시작 시 바탕 화면 바로 가기를 만들거나 업데이트합니다</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>Tasks</source>
+            <translation>작업</translation>
+        </message>
+        <message>
+            <source>Application</source>
+            <translation>앱</translation>
+        </message>
+        <message>
+            <source>Shortcuts</source>
+            <translation>바로 가기</translation>
+        </message>
+        <message>
+            <source>Developer</source>
+            <translation>개발자</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>기타</translation>
+        </message>
+        <message>
+            <source>Created or updated shortcuts: {paths}</source>
+            <translation>바로 가기를 만들거나 업데이트했습니다: {paths}</translation>
+        </message>
+        <message>
+            <source>Bark Notification</source>
+            <translation>Bark 알림</translation>
+        </message>
+        <message>
+            <source>Bark Server URL</source>
+            <translation>Bark 서버 URL</translation>
+        </message>
+        <message>
+            <source>Bark Device Key</source>
+            <translation>Bark 기기 키</translation>
+        </message>
+        <message>
+            <source>Bark Group</source>
+            <translation>Bark 그룹</translation>
+        </message>
+        <message>
+            <source>Bark Sound</source>
+            <translation>Bark 알림음</translation>
+        </message>
+        <message>
+            <source>Bark Level</source>
+            <translation>Bark 알림 수준</translation>
+        </message>
+        <message>
+            <source>Bark Archive</source>
+            <translation>Bark 기록 저장</translation>
+        </message>
+        <message>
+            <source>Send notifications through the Bark iOS app</source>
+            <translation>Bark iOS App을 통해 알림 전송</translation>
+        </message>
+        <message>
+            <source>Bark server URL; do not change unless needed</source>
+            <translation>Bark 서버 URL; 필요한 경우에만 변경하세요</translation>
+        </message>
+        <message>
+            <source>Device key registered in the Bark app</source>
+            <translation>Bark App에 등록된 기기 키</translation>
+        </message>
+        <message>
+            <source>Notification group; leave empty to send without a group</source>
+            <translation>알림 그룹; 비워 두면 그룹을 지정하지 않습니다</translation>
+        </message>
+        <message>
+            <source>Ringtone name; leave empty to use the app default</source>
+            <translation>벨소리 이름; 비워 두면 App 기본 벨소리 사용</translation>
+        </message>
+        <message>
+            <source>Normal: display immediately and wake the screen
+Passive: notification list only
+Time Sensitive: show during Focus
+Critical: sound even in silent mode</source>
+            <translation>일반: 화면을 켜고 즉시 표시
+무음: 알림 목록에만 추가
+시간 민감: 집중 모드에서도 표시
+중요 경고: 무음 모드에서도 소리 재생</translation>
+        </message>
+        <message>
+            <source>Whether to save notifications in Bark history</source>
+            <translation>Bark 기록에 알림을 저장할지 선택합니다</translation>
+        </message>
+        <message>
+            <source>App Default</source>
+            <translation>앱 기본값</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Do Not Save</source>
+            <translation>저장 안 함</translation>
+        </message>
+        <message>
+            <source>active</source>
+            <translation>일반</translation>
+        </message>
+        <message>
+            <source>passive</source>
+            <translation>무음</translation>
+        </message>
+        <message>
+            <source>timeSensitive</source>
+            <translation>시간 지정</translation>
+        </message>
+        <message>
+            <source>Bark Icon</source>
+            <translation>Bark 아이콘</translation>
+        </message>
+        <message>
+            <source>Bark URL</source>
+            <translation>Bark 이동 링크</translation>
+        </message>
+        <message>
+            <source>Notification icon URL; leave empty to use the app default icon</source>
+            <translation>알림 아이콘 URL; 비워 두면 App 기본 아이콘 사용</translation>
+        </message>
+        <message>
+            <source>Link to open when the notification is tapped</source>
+            <translation>알림을 눌렀을 때 열 링크</translation>
+        </message>
+        <message>
+            <source>critical</source>
+            <translation>중요 경고</translation>
+        </message>
+        <message>
+            <source>Child session is not ready. Open the Child Session tab and connect.</source>
+            <translation>자식 세션이 준비되지 않았습니다. "자식 세션" 페이지를 열고 연결하세요.</translation>
+        </message>
     </context>
     <context>
         <name>ScheduleTaskTable</name>
@@ -2066,6 +2329,26 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>수정</translation>
+        </message>
+        <message>
+            <source>Modify Schedule Task</source>
+            <translation>예약 작업 수정</translation>
+        </message>
+        <message>
+            <source>Task Index (-t)</source>
+            <translation>작업 번호 (-t)</translation>
+        </message>
+        <message>
+            <source>Task Name</source>
+            <translation>작업 이름</translation>
+        </message>
+        <message>
+            <source>Windows runs the app with this task at the chosen time, even when it is closed.</source>
+            <translation>앱이 닫혀 있어도 지정한 시간에 Windows가 앱을 실행해 이 작업을 수행합니다.</translation>
         </message>
     </context>
     <context>
@@ -2261,6 +2544,26 @@
             <source>Failed to create task</source>
             <translation>작업 생성 실패</translation>
         </message>
+        <message>
+            <source>Current App</source>
+            <translation>현재 앱</translation>
+        </message>
+        <message>
+            <source>No scheduled tasks</source>
+            <translation>예약된 작업 없음</translation>
+        </message>
+        <message>
+            <source>Run a task every day, week or month without opening the app.</source>
+            <translation>앱을 열지 않아도 매일, 매주, 매월 작업을 실행합니다.</translation>
+        </message>
+        <message>
+            <source>Task Schedule</source>
+            <translation>작업 예약</translation>
+        </message>
+        <message>
+            <source>Windows Task Scheduler starts the app and runs these tasks, even when the app is closed.</source>
+            <translation>앱이 닫혀 있어도 Windows 작업 스케줄러가 앱을 실행해 이 작업들을 수행합니다.</translation>
+        </message>
     </context>
     <context>
         <name>MarkUpWindow</name>
@@ -2283,6 +2586,26 @@
         <message>
             <source>Right click to copy color</source>
             <translation>우클릭으로 색상 복사</translation>
+        </message>
+        <message>
+            <source>Features</source>
+            <translation>특징</translation>
+        </message>
+        <message>
+            <source>Next image (→)</source>
+            <translation>다음 이미지 (→)</translation>
+        </message>
+        <message>
+            <source>No features yet. Press R and click two corners to draw one.</source>
+            <translation>아직 특징이 없습니다. R을 누르고 두 모서리를 클릭해 그리세요.</translation>
+        </message>
+        <message>
+            <source>Previous image (←)</source>
+            <translation>이전 이미지 (←)</translation>
+        </message>
+        <message>
+            <source>Scroll to zoom  ·  Drag empty space to pan  ·  Drag a box to move it, its edges to resize  ·  Right click to copy the color  ·  Changes save automatically</source>
+            <translation>스크롤로 확대/축소  ·  빈 곳을 끌어 이동  ·  박스를 끌어 이동, 가장자리를 끌어 크기 조절  ·  우클릭으로 색상 복사  ·  변경 사항은 자동 저장됩니다</translation>
         </message>
     </context>
     <context>
@@ -2322,6 +2645,10 @@
         <message>
             <source>Already exists in '{}'</source>
             <translation>'{}' 에 이미 존재합니다</translation>
+        </message>
+        <message>
+            <source>Name the feature tasks will look for.</source>
+            <translation>작업이 찾을 특징의 이름을 지정하세요.</translation>
         </message>
     </context>
     <context>
@@ -2918,6 +3245,46 @@
             <source>Error copying task: {error}</source>
             <translation>작업 복사 중 오류 발생: {error}</translation>
         </message>
+        <message>
+            <source>Class Name (English only)</source>
+            <translation>클래스 이름(영문만)</translation>
+        </message>
+        <message>
+            <source>Click a call to insert it at the cursor.</source>
+            <translation>호출을 클릭하면 커서 위치에 삽입됩니다.</translation>
+        </message>
+        <message>
+            <source>Confirm</source>
+            <translation>확인</translation>
+        </message>
+        <message>
+            <source>Create a task from scratch or copy an existing one to start.</source>
+            <translation>작업을 새로 만들거나 기존 작업을 복사해 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Description (Optional)</source>
+            <translation>설명(선택)</translation>
+        </message>
+        <message>
+            <source>Don't Save</source>
+            <translation>저장 안 함</translation>
+        </message>
+        <message>
+            <source>No scripts yet</source>
+            <translation>아직 스크립트가 없습니다</translation>
+        </message>
+        <message>
+            <source>Select task to copy...</source>
+            <translation>복사할 작업 선택...</translation>
+        </message>
+        <message>
+            <source>Task Name</source>
+            <translation>작업 이름</translation>
+        </message>
+        <message>
+            <source>Templates</source>
+            <translation>템플릿</translation>
+        </message>
     </context>
     <context>
         <name>CreateTaskDialog</name>
@@ -3095,6 +3462,10 @@
             <source>Could not write screenshot to {path}</source>
             <translation>{path}에 스크린샷을 저장할 수 없습니다</translation>
         </message>
+        <message>
+            <source>Take a screenshot of the game, then mark up the features tasks should find.</source>
+            <translation>게임 스크린샷을 찍은 뒤 작업이 찾을 특징을 표시하세요.</translation>
+        </message>
     </context>
     <context>
         <name>TemplateInputDialog</name>
@@ -3137,6 +3508,18 @@
             <source>BrowserInteraction</source>
             <translation>BrowserInteraction - 백그라운드</translation>
         </message>
+        <message>
+            <source>Default Interaction</source>
+            <translation>기본 상호작용</translation>
+        </message>
+        <message>
+            <source>WindowsInteraction</source>
+            <translation>Windows 상호작용</translation>
+        </message>
+        <message>
+            <source>ChildSession</source>
+            <translation>ChildSession - 자식 세션에서 마우스와 키보드 조작</translation>
+        </message>
     </context>
     <context>
         <name>ImportWarningDialog</name>
@@ -3170,6 +3553,22 @@
         <message>
             <source>Confirm Delete</source>
             <translation>삭제 확인</translation>
+        </message>
+        <message>
+            <source>Copy annotation</source>
+            <translation>주석 복사</translation>
+        </message>
+        <message>
+            <source>Copy color</source>
+            <translation>색상 복사</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>삭제</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>수정</translation>
         </message>
     </context>
     <context>
@@ -3290,6 +3689,10 @@
         <message>
             <source>Download</source>
             <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Switch</source>
+            <translation>전환</translation>
         </message>
     </context>
     <context>
@@ -3417,6 +3820,14 @@
             <source>The release archive is not a newer plugin version</source>
             <translation>이 릴리스 압축 파일은 더 최신 플러그인 버전이 아닙니다</translation>
         </message>
+        <message>
+            <source>Add a plugin from a ZIP file or a GitHub release.</source>
+            <translation>ZIP 파일이나 GitHub 릴리스에서 플러그인을 추가하세요.</translation>
+        </message>
+        <message>
+            <source>From GitHub: {}</source>
+            <translation>GitHub에서: {}</translation>
+        </message>
     </context>
     <context>
         <name>LabelAndMcpServer</name>
@@ -3450,6 +3861,392 @@
         <message>
             <source>Failed after {seconds}s</source>
             <translation>{seconds}초 후 실패</translation>
+        </message>
+    </context>
+    <context>
+        <name>ConnectionPopover</name>
+        <message>
+            <source>Game window</source>
+            <translation>게임 창</translation>
+        </message>
+        <message>
+            <source>Open folder</source>
+            <translation>폴더 열기</translation>
+        </message>
+    </context>
+    <context>
+        <name>DiagnosisPage</name>
+        <message>
+            <source>Boxes</source>
+            <translation>박스</translation>
+        </message>
+        <message>
+            <source>Captures, OCR results and task screenshots appear here.</source>
+            <translation>캡처, OCR 결과, 작업 스크린샷이 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Developer</source>
+            <translation>개발자</translation>
+        </message>
+        <message>
+            <source>Dump Threads</source>
+            <translation>스레드 덤프</translation>
+        </message>
+        <message>
+            <source>No screenshot yet. Capture one to see it here.</source>
+            <translation>아직 스크린샷이 없습니다. 캡처하면 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>No text found</source>
+            <translation>텍스트를 찾지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>Open image</source>
+            <translation>이미지 열기</translation>
+        </message>
+        <message>
+            <source>Open screenshot folder</source>
+            <translation>스크린샷 폴더 열기</translation>
+        </message>
+        <message>
+            <source>Original</source>
+            <translation>원본</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>최근</translation>
+        </message>
+        <message>
+            <source>Run OCR on the current frame and save a screenshot with the text boxes</source>
+            <translation>현재 화면에서 OCR을 실행하고 텍스트 박스가 표시된 스크린샷을 저장합니다</translation>
+        </message>
+        <message>
+            <source>Saved to {path}</source>
+            <translation>{path}에 저장했습니다</translation>
+        </message>
+        <message>
+            <source>Screenshots</source>
+            <translation>스크린샷</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>폴더에서 보기</translation>
+        </message>
+        <message>
+            <source>Write every thread's stack to logs/thread_dumps.txt</source>
+            <translation>모든 스레드의 스택을 logs/thread_dumps.txt에 기록합니다</translation>
+        </message>
+    </context>
+    <context>
+        <name>Dialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>확인</translation>
+        </message>
+    </context>
+    <context>
+        <name>LogPage</name>
+        <message>
+            <source>Jump to latest</source>
+            <translation>최신으로 이동</translation>
+        </message>
+        <message>
+            <source>lines</source>
+            <translation>줄</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavigationView</name>
+        <message>
+            <source>Collapse</source>
+            <translation>접기</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>펼치기</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunBar</name>
+        <message>
+            <source>+{count} queued</source>
+            <translation>+{count}개 대기 중</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Cancel this task</source>
+            <translation>이 작업 취소</translation>
+        </message>
+        <message>
+            <source>Game</source>
+            <translation>게임</translation>
+        </message>
+        <message>
+            <source>Launches the game if needed, then runs triggers and queued tasks</source>
+            <translation>필요하면 게임을 실행한 뒤 트리거와 대기 중인 작업을 실행합니다</translation>
+        </message>
+        <message>
+            <source>Launching {name}</source>
+            <translation>{name} 실행 중</translation>
+        </message>
+        <message>
+            <source>No game selected</source>
+            <translation>선택된 게임 없음</translation>
+        </message>
+        <message>
+            <source>Pause {name}</source>
+            <translation>{name} 일시정지</translation>
+        </message>
+        <message>
+            <source>Start {name}</source>
+            <translation>{name} 시작</translation>
+        </message>
+    </context>
+    <context>
+        <name>TaskDetail</name>
+        <message>
+            <source>This task has no settings.</source>
+            <translation>이 작업에는 설정이 없습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TasksPage</name>
+        <message>
+            <source>All</source>
+            <translation>전체</translation>
+        </message>
+        <message>
+            <source>More actions</source>
+            <translation>추가 작업</translation>
+        </message>
+        <message>
+            <source>On-demand</source>
+            <translation>수동</translation>
+        </message>
+        <message>
+            <source>Paused</source>
+            <translation>일시정지됨</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>대기 중</translation>
+        </message>
+        <message>
+            <source>Run task</source>
+            <translation>작업 실행</translation>
+        </message>
+        <message>
+            <source>Select a task to see its settings.</source>
+            <translation>작업을 선택하면 설정이 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
+        </message>
+        <message>
+            <source>Triggers</source>
+            <translation>트리거</translation>
+        </message>
+    </context>
+    <context>
+        <name>Toast</name>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+    </context>
+    <context>
+        <name>ChildSessionTab</name>
+        <message>
+            <source>Enable</source>
+            <translation>사용</translation>
+        </message>
+        <message>
+            <source>Forget</source>
+            <translation>삭제</translation>
+        </message>
+        <message>
+            <source>Child session sign-in</source>
+            <translation>자식 세션 로그인</translation>
+        </message>
+        <message>
+            <source>Enter your Windows account password (not the PIN). For a Microsoft account, this is the Microsoft account password. It is saved in Windows Credential Manager.</source>
+            <translation>Windows 계정 비밀번호를 입력하세요(PIN 아님). Microsoft 계정은 Microsoft 계정 비밀번호입니다. Windows 자격 증명 관리자에 저장됩니다.</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>비밀번호</translation>
+        </message>
+        <message>
+            <source>Child Session</source>
+            <translation>자식 세션</translation>
+        </message>
+        <message>
+            <source>Child sessions in Windows</source>
+            <translation>Windows 자식 세션</translation>
+        </message>
+        <message>
+            <source>Saved password</source>
+            <translation>저장된 비밀번호</translation>
+        </message>
+        <message>
+            <source>Run the agent as admin</source>
+            <translation>에이전트를 관리자로 실행</translation>
+        </message>
+        <message>
+            <source>Needed when the game runs as admin; Windows asks once per session sign-in.</source>
+            <translation>게임이 관리자로 실행될 때 필요합니다. 세션 로그인마다 Windows가 한 번 묻습니다.</translation>
+        </message>
+        <message>
+            <source>Close in the child session</source>
+            <translation>자식 세션에서 닫기</translation>
+        </message>
+        <message>
+            <source>Startup apps to close in the child session only, comma separated.</source>
+            <translation>자식 세션에서만 닫을 시작 프로그램(쉼표로 구분).</translation>
+        </message>
+        <message>
+            <source>View only</source>
+            <translation>보기 전용</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>사용 중</translation>
+        </message>
+        <message>
+            <source>Off. Needs admin once.</source>
+            <translation>꺼짐. 관리자 권한이 한 번 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>저장 안 됨</translation>
+        </message>
+        <message>
+            <source>Enabling child sessions needs admin. Restart this app as admin and try again.</source>
+            <translation>자식 세션을 사용하려면 관리자 권한이 필요합니다. 이 앱을 관리자로 다시 시작한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Child sessions enabled.</source>
+            <translation>자식 세션을 사용하도록 설정했습니다.</translation>
+        </message>
+        <message>
+            <source>Windows refused to enable child sessions.</source>
+            <translation>Windows가 자식 세션 사용을 거부했습니다.</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>로그인</translation>
+        </message>
+        <message>
+            <source>Windows refused to sign out the child session.</source>
+            <translation>Windows가 자식 세션 로그아웃을 거부했습니다.</translation>
+        </message>
+        <message>
+            <source>Saved for {user}</source>
+            <translation>{user}용으로 저장됨</translation>
+        </message>
+        <message>
+            <source>Sign-in failed (code {code}). If your password changed, forget the saved password and connect again.</source>
+            <translation>로그인에 실패했습니다(코드 {code}). 비밀번호가 바뀌었다면 저장된 비밀번호를 삭제하고 다시 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Forget password</source>
+            <translation>비밀번호 삭제</translation>
+        </message>
+        <message>
+            <source>admin</source>
+            <translation>관리자</translation>
+        </message>
+        <message>
+            <source>not admin</source>
+            <translation>관리자 아님</translation>
+        </message>
+        <message>
+            <source>Could not start the session view: {error}</source>
+            <translation>세션 화면을 시작할 수 없습니다: {error}</translation>
+        </message>
+        <message>
+            <source>Not started</source>
+            <translation>시작 안 됨</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation>시작</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
+        </message>
+        <message>
+            <source>Runs the game in a separate Windows session, so tasks never use your mouse and keyboard. Select the ChildSession capture to use it. The session stops when ok-script exits.</source>
+            <translation>별도의 Windows 세션에서 게임을 실행하므로 작업이 내 마우스와 키보드를 사용하지 않습니다. ChildSession 캡처를 선택하면 사용됩니다. ok-script를 종료하면 세션도 종료됩니다.</translation>
+        </message>
+        <message>
+            <source>Start with ok-script</source>
+            <translation>ok-script와 함께 시작</translation>
+        </message>
+        <message>
+            <source>When the ChildSession capture is selected, start the child session with ok-script.</source>
+            <translation>ChildSession 캡처를 선택하면 ok-script 시작 시 자식 세션을 시작합니다.</translation>
+        </message>
+        <message>
+            <source>Stop</source>
+            <translation>중지</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>시작 중</translation>
+        </message>
+        <message>
+            <source>Child sessions are off in Windows. Enable them in Settings.</source>
+            <translation>Windows에서 자식 세션이 꺼져 있습니다. 설정에서 사용하도록 설정하세요.</translation>
+        </message>
+        <message>
+            <source>Press Start to sign in the child session.</source>
+            <translation>"시작"을 누르면 자식 세션에 로그인합니다.</translation>
+        </message>
+        <message>
+            <source>Running</source>
+            <translation>실행 중</translation>
+        </message>
+        <message>
+            <source>game: not started</source>
+            <translation>게임: 시작 안 됨</translation>
+        </message>
+        <message>
+            <source>agent: starting, about a minute after sign-in</source>
+            <translation>에이전트: 시작 중, 로그인 후 약 1분</translation>
+        </message>
+        <message>
+            <source>Stop the child session?</source>
+            <translation>자식 세션을 중지할까요?</translation>
+        </message>
+        <message>
+            <source>Closes the game in the child session. It also stops when ok-script exits.</source>
+            <translation>자식 세션의 게임을 닫습니다. ok-script를 종료할 때도 중지됩니다.</translation>
+        </message>
+        <message>
+            <source>Session {id}</source>
+            <translation>세션 {id}</translation>
+        </message>
+        <message>
+            <source>agent: {admin}</source>
+            <translation>에이전트: {admin}</translation>
+        </message>
+        <message>
+            <source>game: {title} {width}x{height}</source>
+            <translation>게임: {title} {width}x{height}</translation>
         </message>
     </context>
 </TS>

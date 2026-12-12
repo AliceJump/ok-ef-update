@@ -22,6 +22,8 @@ cryptography==50.0.0
     # via ok-end-field
 darkdetect==0.8.0
     # via pyside6-fluent-widgets
+dulwich==1.2.22
+    # via pyappify
 idna==3.18
     # via requests
 json5==0.15.0
@@ -106,6 +108,8 @@ six==1.17.0
 typing-extensions==4.16.0
     # via ok-script
 urllib3==2.7.0
-    # via requests
+    # via
+    #   dulwich
+    #   requests
 websockets==15.0.1
     # via ok-end-field

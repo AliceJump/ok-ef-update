@@ -80,6 +80,21 @@ class Logger:
         return stack_trace_str
 
 
+class _PrefixAdapter(logging.LoggerAdapter):
+    def process(self, msg, kwargs):
+        return f"{self.extra['name']}:{msg}", kwargs
+
+
+def get_std_logger(name: str) -> logging.LoggerAdapter:
+    """Return a standard-library logger writing to ok's handlers.
+
+    Unlike :class:`Logger`, it accepts printf-style arguments
+    (``log.info("%s", value)``), which third-party libraries such as pyappify use.
+    """
+    _ensure_default_console_logger()
+    return _PrefixAdapter(_ok_logger, {'name': name.split('.')[-1]})
+
+
 def _log_exception_handler(exc_type, exc_value, exc_traceback):
     if _ok_logger is not None:
         tb_lines = traceback.format_exception(exc_type, exc_value, exc_traceback)
@@ -176,7 +191,8 @@ def config_logger(config=None, name='ok-script'):
         _file_handler.close()
         _file_handler = None
 
-    parser = argparse.ArgumentParser(description='Process some parameters.')
+    # add_help=False: -h means --headless (ok.util.process), argparse's -h/--help would exit here.
+    parser = argparse.ArgumentParser(description='Process some parameters.', add_help=False)
     parser.add_argument('--parent_pid', type=int, help='Parent process ID', default=0)
     args, _ = parser.parse_known_args()
 
