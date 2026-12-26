@@ -112,4 +112,6 @@ urllib3==2.7.0
     #   dulwich
     #   requests
 websockets==15.0.1
-    # via ok-end-field
+    # via
+    #   ok-end-field
+    #   ok-script
