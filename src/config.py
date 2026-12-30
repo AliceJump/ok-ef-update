@@ -7,7 +7,7 @@ from src.core.email_config import email_config_option
 from src.interaction.EfInteraction import EfInteraction
 from src.tasks.daily.finally_file import decode
 
-version = "v2.0.50"
+version = "v2.0.51"
 
 
 def blur_area(width, height):
@@ -90,6 +90,14 @@ config = {
         "check_hdr": False,  # 当用户开启AutoHDR时候提示用户, 但不禁止使用
         "force_no_hdr": False,  # True=当用户开启AutoHDR时候禁止使用
         "require_bg": True,  # 要求使用后台截图
+    },
+    "browser": {
+        "url": "https://endfield.hypergryph.com/cloud",
+        "resolution": (1920, 1080),
+        "channels": ["chrome", "msedge"],
+        "navigation_timeout": 120,
+        "capture": "webrtc",
+        "nick": "云·终末地（持续优化中）",
     },
     "start_timeout": 120,  # 首次启动的 SDK/反作弊初始化可能超过 60 秒
     "window_size": {"width": 1440, "height": 900, "min_width": 600, "min_height": 450},  # ok-script窗口大小
