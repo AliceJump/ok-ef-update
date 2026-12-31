@@ -17,7 +17,7 @@ from src.core.global_config_store import KEY_CONFIG_NAME, get_global_config
 from src.data.FeatureList import FeatureList as fL
 from src.image.frame_processes import isolate_by_hsv_ranges
 from src.image.hsv_config import HSVRange as hR
-from src.interaction.EfInteraction import hold_native_ctrl, scroll_native_at_cursor
+from src.interaction.EfInteraction import EfInteraction, hold_native_ctrl, scroll_native_at_cursor
 from src.interaction.Key import move_keys as send_move_keys
 from src.interaction.KeyConfig import KeyConfigManager
 from src.interaction.Mouse import (
@@ -320,15 +320,17 @@ class RuntimeMixin:
                 x, y = x.relative_with_variance(0.5, 0.5)
             self._check_left_click_danger()
             _input_target.check()
-            communicate.emit_draw_box("left_click", [Box(max(0, x - 10), max(0, y - 10), 20, 20,
-                                                         name="click", confidence=-1)], "green")
+            communicate.emit_draw_box(
+                "left_click", [Box(max(0, x - 10), max(0, y - 10), 20, 20, name="click", confidence=-1)], "green"
+            )
             if _input_target.page is not None:
                 with cloud_input.browser_mouse_return(_input_target.interaction):
                     cloud_input.browser_click_bound(_input_target, x, y, down_time)
             else:
                 _input_target.check()
-                _input_target.interaction.click(x, y, move_back=False, name=name, move=move,
-                                                down_time=down_time, key="left")
+                _input_target.interaction.click(
+                    x, y, move_back=False, name=name, move=move, down_time=down_time, key="left"
+                )
             self.executor.reset_scene()
             return True
         if isinstance(x, (Box, list)) and browser_selected(getattr(self, "_executor", None)):
@@ -555,6 +557,15 @@ class RuntimeMixin:
             limit,
             target_height,
         )
+
+    def swipe(self, from_x, from_y, to_x, to_y, duration=0.5, after_sleep=0.1, settle_time=0):
+        """本地交互直接传秒，其他后端沿用框架的毫秒转换。"""
+        interaction = self.executor.interaction
+        if not isinstance(interaction, EfInteraction):
+            return super().swipe(from_x, from_y, to_x, to_y, duration, after_sleep, settle_time)
+        self.executor.reset_scene()
+        interaction.swipe(from_x, from_y, to_x, to_y, duration=duration, settle_time=settle_time)
+        self.sleep(after_sleep)
 
     def scroll_at_cursor(self, delta: int) -> None:
         """Scroll at the current cursor using resolution-scaled Windows wheel units."""
